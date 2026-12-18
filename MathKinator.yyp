@@ -35,7 +35,9 @@
   },
   "name":"MathKinator",
   "resources":[
+    {"id":{"name":"obj_textM","path":"objects/obj_textM/obj_textM.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
+    {"id":{"name":"spr_caixa","path":"sprites/spr_caixa/spr_caixa.yy",},},
     {"id":{"name":"spr_card_button","path":"sprites/spr_card_button/spr_card_button.yy",},},
     {"id":{"name":"spr_dialogo","path":"sprites/spr_dialogo/spr_dialogo.yy",},},
     {"id":{"name":"spr_fundo","path":"sprites/spr_fundo/spr_fundo.yy",},},
