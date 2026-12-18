@@ -1,5 +1,16 @@
 //variaveis de controle tween
 
 //valor maximo e minimo que a onda pode chegar
-maxi = ystart - 32
-mini = ystart + 32
+maxi = ystart - 20
+mini = ystart + 20
+
+//variavel que serve de direção
+sobe_desce = true
+
+
+
+//variavel teste de tempo
+alarme = "espere"
+
+//alarme de dalay
+alarm[1] = 1
