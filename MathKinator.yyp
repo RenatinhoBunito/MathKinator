@@ -39,6 +39,7 @@
   "name":"MathKinator",
   "resources":[
     {"id":{"name":"tween_curves","path":"animcurves/tween_curves/tween_curves.yy",},},
+    {"id":{"name":"obj_fullscreem","path":"objects/obj_fullscreem/obj_fullscreem.yy",},},
     {"id":{"name":"obj_textM","path":"objects/obj_textM/obj_textM.yy",},},
     {"id":{"name":"obj_tween","path":"objects/obj_tween/obj_tween.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
