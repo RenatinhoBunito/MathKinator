@@ -12,8 +12,8 @@
   "name":"obj_textM",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Titulo",
+    "path":"folders/Objects/Titulo.yy",
   },
   "parentObjectId":null,
   "persistent":false,
