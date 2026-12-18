@@ -38,5 +38,5 @@
     "path":"sprites/spr_caixa/spr_caixa.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

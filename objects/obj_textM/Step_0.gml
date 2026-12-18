@@ -44,3 +44,5 @@ if (mouse_sob) {
 	tween(id, "image_yscale", 1,)
 	
 }
+
+#endregion
