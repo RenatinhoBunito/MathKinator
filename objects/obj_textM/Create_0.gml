@@ -1,4 +1,5 @@
-
+//transparencia da caixa
+image_alpha = .01
 
 //variaveis de controle tween
 

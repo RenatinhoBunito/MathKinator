@@ -35,13 +35,13 @@ var mouse_sob = position_meeting(mouse_x, mouse_y, id)
 
 if (mouse_sob) {
 	
-	tween(id, "image_xscale", 1.4,)
-	tween(id, "image_yscale", 1.4,)
+	tween(id, "txtx", 1.5,)
+	tween(id, "txty", 1.5,)
 	
 } else {
 
-	tween(id, "image_xscale", 1,)
-	tween(id, "image_yscale", 1,)
+	tween(id, "txtx", 1,)
+	tween(id, "txty", 1,)
 	
 }
 
