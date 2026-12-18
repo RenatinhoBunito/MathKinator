@@ -36,6 +36,11 @@
   "name":"MathKinator",
   "resources":[
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"spr_card_button","path":"sprites/spr_card_button/spr_card_button.yy",},},
+    {"id":{"name":"spr_dialogo","path":"sprites/spr_dialogo/spr_dialogo.yy",},},
+    {"id":{"name":"spr_fundo","path":"sprites/spr_fundo/spr_fundo.yy",},},
+    {"id":{"name":"spr_math_body","path":"sprites/spr_math_body/spr_math_body.yy",},},
+    {"id":{"name":"spr_math_head","path":"sprites/spr_math_head/spr_math_head.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
