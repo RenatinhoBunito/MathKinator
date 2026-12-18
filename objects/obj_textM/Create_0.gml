@@ -14,3 +14,7 @@ alarme = "espere"
 
 //alarme de dalay
 alarm[1] = 1
+
+//variavel de escala de texto
+txtx = 1
+txty = 1 
