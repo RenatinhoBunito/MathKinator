@@ -61,6 +61,8 @@
     {"id":{"name":"obj_exemplo_movimento","path":"objects/obj_exemplo_movimento/obj_exemplo_movimento.yy",},},
     {"id":{"name":"obj_fullscreem","path":"objects/obj_fullscreem/obj_fullscreem.yy",},},
     {"id":{"name":"obj_jogar","path":"objects/obj_jogar/obj_jogar.yy",},},
+    {"id":{"name":"obj_math_body","path":"objects/obj_math_body/obj_math_body.yy",},},
+    {"id":{"name":"obj_math_head","path":"objects/obj_math_head/obj_math_head.yy",},},
     {"id":{"name":"obj_textA","path":"objects/obj_textA/obj_textA.yy",},},
     {"id":{"name":"obj_textA2","path":"objects/obj_textA2/obj_textA2.yy",},},
     {"id":{"name":"obj_textH","path":"objects/obj_textH/obj_textH.yy",},},
