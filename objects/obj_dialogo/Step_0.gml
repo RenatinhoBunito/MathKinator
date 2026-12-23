@@ -1,9 +1,21 @@
 
 
 
-if (mouse_check_button_pressed(mb_left)) indice ++
 
 
-if (indice >= 4) indice = 0
 
-string_copy(apresentacao, 1, _cont)
+
+
+	if (indice == 4 and feito == false)  {
+	
+	
+		indice = 0
+		dialogo = fase_chute
+		event_user(0)
+		feito = true
+	
+}
+
+
+
+	
