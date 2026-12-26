@@ -20,7 +20,7 @@ var _yvdd = y - sprite_height / 2 + _marg
 if ( dialogo == apresentacao ) { 
 	draw_text_ext_transformed(_xvdd, _yvdd, dialogo[indice], 11, sprite_width -  2 *_marg, 1, 1, 0)
 } else if (dialogo == fase_chute) {
-	draw_text_ext_transformed(_xvdd, _yvdd, "seu numero é " + string(chute) + "?", 11, sprite_width -  2 *_marg, 1, 1, 0)
+	draw_text_ext_transformed(_xvdd, _yvdd, "seu numero é " + string(global.chute) + "?", 11, sprite_width -  2 *_marg, 1, 1, 0)
 } else if ( dialogo == acerto) {
 	draw_text_ext_transformed(_xvdd, _yvdd, "Ebaa, acertei. CLique no botão Voltar para reiniciar o jogo", 11, sprite_width -  2 *_marg, 1, 1, 0)
 }

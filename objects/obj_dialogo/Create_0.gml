@@ -3,7 +3,7 @@ tween(id, "y", 72, tween_animation.bounce ,180)
 //variavel de controle de evento user 
 feito = false
 
-chute = 50
+global.chute = 50
 
 
 indice = 0 
@@ -15,7 +15,7 @@ apresentacao = [ "Olá eu sou o MathKinator",
 			
 fase_chute = true
 
-acerto = true 
+acerto = undefined
 
 dialogo = apresentacao
 

@@ -5,3 +5,9 @@ menor = 1
 
 
 
+//variavel de resposta
+resposta = ""
+
+
+
+

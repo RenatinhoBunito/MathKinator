@@ -11,10 +11,18 @@
 	
 		indice = 0
 		dialogo = fase_chute
-		event_user(0)
+		with (obj_maior) {
+			event_user(0)
+		}
+		with (obj_menor) {
+			event_user(0)
+		}
+		with (obj_acerto) {
+			event_user(0)
+		}
 		feito = true
 	
-}
+	}
 
 
 
