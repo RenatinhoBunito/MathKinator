@@ -96,6 +96,7 @@
     {"id":{"name":"scr_squiggle","path":"scripts/scr_squiggle/scr_squiggle.yy",},},
     {"id":{"name":"scr_tween","path":"scripts/scr_tween/scr_tween.yy",},},
     {"id":{"name":"shd_squiggle","path":"shaders/shd_squiggle/shd_squiggle.yy",},},
+    {"id":{"name":"snd_beep","path":"sounds/snd_beep/snd_beep.yy",},},
     {"id":{"name":"faixadebaixo","path":"sprites/faixadebaixo/faixadebaixo.yy",},},
     {"id":{"name":"spr_caixa","path":"sprites/spr_caixa/spr_caixa.yy",},},
     {"id":{"name":"spr_card_button","path":"sprites/spr_card_button/spr_card_button.yy",},},

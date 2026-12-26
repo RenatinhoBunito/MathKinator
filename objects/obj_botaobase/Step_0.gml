@@ -18,6 +18,7 @@ if (mouse_sob) {
 		
 		tween(id, "x_txt",  2 , tween_animation.elastic, 60)
 		tween(id, "y_txt",  1.8 , tween_animation.elastic,60)
+		audio_play_sound(snd_beep, 1,0)
 		minha_func()
 		
 	}
