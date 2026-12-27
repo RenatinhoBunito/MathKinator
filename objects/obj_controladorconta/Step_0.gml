@@ -13,7 +13,9 @@ if (resposta == "maior") {
 	
 	with (obj_dialogo) {
 		dialogo = acerto	
-		
+	}
+	with (obj_math_head) {
+		image_index = 1
 	}
 
 }
